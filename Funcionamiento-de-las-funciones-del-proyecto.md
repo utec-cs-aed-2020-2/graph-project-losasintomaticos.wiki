@@ -2,6 +2,8 @@
 Bienvendido al Wiki del proyecto Hito 1 del equipo de los asintomaticos!
 En esta página se explicarán las funciones y métodos realizados para el proyecto, además de algunos ejemplos que demuestran su funcionamiento.
 
+_(Nota: Para compilar el código del proyecto es necesario el uso de la herramienta de software CMAKE tanto para CLion o Visual Studio Code)_
+***
 ## Grafos
 Los grafos implementados en el proyecto se dividen en dos categorías, los dirigidos y los no dirigidos. Como en tareas anteriores, los grafos están basados en una estructura de vértices y aristas, donde los vértices tienen un ID y un dato. Las aristas unen los vértices mediante el uso de IDs y se diferencian mediante un peso. Las funciones `createEdge()` e `insertVertex()` hacen los mencionado anteriormente. La función `deleteEdge()` elimina una arista; la función `isConnected()` verifica la conexión entre dos vértices; la función `empty()` pregunta si el vértice se encuentra vacío; y la función `findById()` recorre todos los vértices hasta encontrar el pedido por el usuario según su ID.
 
