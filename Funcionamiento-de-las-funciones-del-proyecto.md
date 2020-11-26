@@ -2,20 +2,20 @@
 Bienvendido al Wiki del proyecto Hito 1 del equipo de los asintomaticos!
 En esta página se explicarán las funciones y métodos realizados para el proyecto, además de algunos ejemplos que demuestran su funcionamiento.
 
-_(Nota: Para compilar el código del proyecto es necesario el uso de la herramienta de software CMAKE tanto para CLion o Visual Studio Code)_
+_(Nota: Para compilar el código del proyecto es necesario el uso de la herramienta de software CMAKE tanto para CLion 2020.2.1 o Visual Studio Code última versión)_
 ***
 ## Grafos
-Los grafos implementados en el proyecto se dividen en dos categorías, los dirigidos y los no dirigidos. Como en tareas anteriores, los grafos están basados en una estructura de vértices y aristas, donde los vértices tienen un ID y un dato. Las aristas unen los vértices mediante el uso de IDs y se diferencian mediante un peso. Las funciones `createEdge()` e `insertVertex()` hacen los mencionado anteriormente. La función `deleteEdge()` elimina una arista; la función `isConnected()` verifica la conexión entre dos vértices; la función `empty()` pregunta si el vértice se encuentra vacío; y la función `findById()` recorre todos los vértices hasta encontrar el pedido por el usuario según su ID.
+Los grafos implementados en el proyecto se dividen en dos categorías, los dirigidos y los no dirigidos. Al igual que en tareas anteriores, los grafos están basados en una estructura de vértices y aristas, donde los vértices tienen un ID y un _value_. Las aristas unen los vértices mediante el uso de IDs y se diferencian mediante un peso o _weight_. Las funciones `createEdge()` e `insertVertex()` hacen los mencionado anteriormente. La función `deleteEdge()` elimina una arista; la función `isConnected()` verifica la conexión entre dos vértices; la función `empty()` pregunta si el vértice se encuentra vacío; y la función `findById()` recorre todos los vértices hasta encontrar el pedido por el usuario según su ID.
 
 Las grafos `UnDirectedGraph` y `DirectedGraph` son dos aplicaciones de la estructura mencionada anteriormente que se diferencian por el tipo de conexión que tienen los vértices entre ellos mismos. Para el primer grafo, los vértices se encuentran conectados por aristas dirigidas a otros vértices. El segundo grafo no tiene esta característica, sus conexiones no son dirigidas.
 
 ## Algoritmos
-Para este proyecto se añadieron los algoritmos de Prim y Kruskal. Estos algoritmos basados en grafos son bastante útiles para ordenar objetos según una jerarquía o peso. Prim es similar a Kruskal, sin embargo, este requiere de un vértice madre para empezar, Kruskal empieza en un vértice aleatorio. El ejemplo que se usó para demostrar el funcionamiento de ambos algoritmos se muestra en la siguiente imagen.
+Para este proyecto se añadieron los algoritmos de Prim y Kruskal. Estos algoritmos basados en grafos son bastante útiles para ordenar objetos según una jerarquía o peso. Kruskal parte de un vértice aleatorio, Prim  sin embargo, requiere de un vértice madre para funcionar. El ejemplo que se usó para demostrar el funcionamiento de ambos algoritmos se muestra en la siguiente imagen.
 
 ![](https://i.imgur.com/rceHpnw.jpeg)
 1. Ejemplo de grafo
 
-Cuando se elige el algoritmo de Prim en el Menú, la consola mostrará el ejemplo mostrado anteriormente, puesto que ya se encuentra cargado en el programa. Lo mismo sucede cuando se elige el algoritmo de Kruskal en el Menú. Las respuestas de la consola se muestran de manera gráfica a continuación.
+Cuando se elige el algoritmo de Prim en el Menú, la consola mostrará el ejemplo mostrado anteriormente, puesto que ya se encuentra cargado en el programa. Lo mismo sucede cuando se elige el algoritmo de Kruskal en el Menú. Las respuestas de la consola se muestran a continuación de manera gráfica.
 
 ![](https://i.imgur.com/mW8WQOw.jpeg)
 2. Grafo ejemplo según el algoritmo de Prim
@@ -36,4 +36,5 @@ El menú  es la interface creada en la consola para que el usuario pueda interac
 * Grafo Prim
 * Grafo Kruskal
 * Salir
+
 El usuario tiene la opción de digitar entre los números del 1-6 para elegir la opción deseada. En caso se escoga un número erróneo el programa le pedirá al usuario digitar nuevamente una opción correcta.
