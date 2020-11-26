@@ -2,6 +2,11 @@
 Bienvendido al Wiki del proyecto Hito 1 del equipo de los asintomaticos!
 En esta página se explicarán las funciones y métodos realizados para el proyecto, además de algunos ejemplos que demuestran su funcionamiento.
 
+## Grafos
+Los grafos implementados en el proyecto se dividen en dos categorías, los dirigidos y los no dirigidos. Como en tareas anteriores, los grafos están basados en una estructura de vértices y aristas, donde los vértices tienen un ID y un dato. Las aristas unen los vértices mediante el uso de IDs y se diferencian mediante un peso. Las funciones `createEdge()` e `insertVertex()` hacen los mencionado anteriormente. La función `deleteEdge()` elimina una arista; la función `isConnected()` verifica la conexión entre dos vértices; la función `empty()` pregunta si el vértice se encuentra vacío; y la función `findById()` recorre todos los vértices hasta encontrar el pedido por el usuario según su ID.
+
+Las grafos `UnDirectedGraph` y `DirectedGraph` son dos aplicaciones de la estructura mencionada anteriormente que se diferencian por el tipo de conexión que tienen los vértices entre ellos mismos. Para el primer grafo, los vértices se encuentran conectados por aristas dirigidas a otros vértices. El segundo grafo no tiene esta característica, sus conexiones no son dirigidas.
+
 ## Algoritmos
 Para este proyecto se añadieron los algoritmos de Prim y Kruskal. Estos algoritmos basados en grafos son bastante útiles para ordenar objetos según una jerarquía o peso. Prim es similar a Kruskal, sin embargo, este requiere de un vértice madre para empezar, Kruskal empieza en un vértice aleatorio. El ejemplo que se usó para demostrar el funcionamiento de ambos algoritmos se muestra en la siguiente imagen.
 
@@ -15,9 +20,6 @@ Cuando se elige el algoritmo de Prim en el Menú, la consola mostrará el ejempl
 
 ![](https://i.imgur.com/7P2rOcZ.jpeg)
 3. Grafo ejemplo según el algoritmo de Kruskal
-
-## Grafos
-
 
 ## Parser
 
