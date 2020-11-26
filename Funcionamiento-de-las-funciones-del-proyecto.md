@@ -29,3 +29,11 @@ Para la primera entrega del proyecto se pidió crear una función capaz de leer 
 Este documento tiene como información todos los aeropuertos del Perú. Al ser leído y transformado a grafo, los vértices se generan con los nombres de los aeropuertos (con su respectivo ID), y la arista se genera a base a la heurística, que se calcula con los valores de latitud y longitud. Esto permite obtener la distancia entre aeropuertos. Finalmente, las funciones `Get_ID()`, `euclid()`, `get_la` y `get_lo` obtienen el ID, la heurística, la latitud y la longitud respectivamente.
 
 ## Menu
+El menú  es la interface creada en la consola para que el usuario pueda interactuar con el programa. Cuando el programa se compila, el menú muestra las siguientes opciones:
+* Grafo Dirigido
+* Grafo No Dirigido
+* Grafo a base de un documento JSON
+* Grafo Prim
+* Grafo Kruskal
+* Salir
+El usuario tiene la opción de digitar entre los números del 1-6 para elegir la opción deseada. En caso se escoga un número erróneo el programa le pedirá al usuario digitar nuevamente una opción correcta.
